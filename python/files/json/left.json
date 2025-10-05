@@ -1,0 +1,17 @@
+{
+  "A": "aaa",
+  "B": {
+    "type": "string",
+    "value": "bbb"
+  },
+  "C": {
+    "C1": "ccc1",
+    "C2": {
+      "type": "list",
+      "values": [
+        "ccc2",
+        "ccc2"
+      ]
+    }
+  }
+}

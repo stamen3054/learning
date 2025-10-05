@@ -1,0 +1,24 @@
+{
+  "B": {
+    "type": "number"
+  },
+  "C": {
+    "C1": "ccc1",
+    "C2": {
+      "type": "list",
+      "values": [
+        "ccc2",
+        "ccc3"
+      ]
+    }
+  },
+  "A": "aaa",
+  "D": "ddd",
+  "E": {
+    "EE": {
+      "EEE": [
+        "eee"
+      ]
+    }
+  }
+}
